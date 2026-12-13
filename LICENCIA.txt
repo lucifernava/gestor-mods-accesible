@@ -1,0 +1,31 @@
+Gestor de mods accesible
+Copyright (c) 2026 lucifernava. Todos los derechos reservados.
+
+Uso gratuito:
+Puedes descargar y usar este programa gratis, en tu propia computadora, para
+uso personal.
+
+No está permitido, sin permiso escrito del autor:
+- copiar el programa para distribuirlo, publicarlo o compartirlo en otros
+  sitios (enlaza a la página oficial en su lugar);
+- venderlo ni incluirlo en otros productos;
+- modificarlo, descompilarlo ni hacer obras derivadas, salvo en lo que lo
+  permitan las licencias de los componentes de terceros (por ejemplo, la
+  GNU LGPL permite reemplazar sus bibliotecas y depurar ese cambio).
+
+Página oficial: https://github.com/lucifernava/gestor-mods-accesible
+
+El programa se ofrece "tal cual", sin garantía de ningún tipo. El autor no se
+hace responsable de daños en juegos, archivos o equipos. Antes de cambiar
+archivos de un juego, el programa hace copia de seguridad, pero conviene que
+tengas tu propio respaldo.
+
+Componentes de terceros:
+El programa incluye componentes de otras personas (7-Zip, Python, wxPython y
+otros). Esos componentes NO están cubiertos por las restricciones de arriba:
+cada uno conserva su propia licencia, descrita en TERCEROS.txt. Por ejemplo,
+7-Zip se distribuye bajo la licencia GNU LGPL y se puede obtener libremente en
+https://www.7-zip.org.
+
+Los mods de videojuegos que el programa descarga pertenecen a sus autores y
+tienen sus propias licencias.
