@@ -15,20 +15,28 @@ con el teclado y el programa anuncia cada resultado.
 
 1. Entra en la página de versiones:
    https://github.com/lucifernava/gestor-mods-accesible/releases/latest
-2. En la sección "Assets", descarga el archivo `GestorMods-0.2.0.zip`.
+2. En la sección "Assets", descarga el archivo `GestorMods-0.3.0.zip`.
 3. (Opcional) Comprueba que el archivo es el original. Abre PowerShell en la
    carpeta de descargas y escribe:
 
-       Get-FileHash GestorMods-0.2.0.zip
+       Get-FileHash GestorMods-0.3.0.zip
 
    El resultado debe ser exactamente:
 
-       CD82741F31AE6B49502E1D9845A5ADCDC3EDBAE9EA9BBA9F43082E83EDD33CD3
+       E938B631D91BEFF1E784B0BD7B8EB0B1D799E453746195DD05252F158891FE57
 
 4. Extrae el .zip (menú contextual, "Extraer todo") en una carpeta tuya, por
    ejemplo en Documentos. No lo pongas en "Archivos de programa": así el
    programa puede actualizarse solo.
 5. Abre `GestorMods.exe` dentro de la carpeta `GestorMods`.
+
+### Actualizar el programa
+
+No hace falta volver a descargarlo. Cuando hay una versión nueva, el programa
+avisa al abrirse (también puedes buscarla en el menú Ayuda, "Buscar
+actualización del programa"). Elige "Actualizar ahora": se descarga, se
+comprueba y el programa se abre solo con la versión nueva. Tus mods, juegos y
+opciones se conservan.
 
 ### Aviso de Windows
 
