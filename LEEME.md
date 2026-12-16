@@ -10,20 +10,23 @@ con el teclado y el programa anuncia cada resultado.
 - Antes de cambiar un archivo del juego hace copia de seguridad. Si algo falla,
   el juego vuelve a quedar como estaba.
 - Avisa cuando hay versiones nuevas de los mods y del propio programa.
+- Algunos mods son ports para PC que usan tu propia imagen de disco (Mario
+  Kart Wii, Melee, Tenkaichi 3, Mortal Kombat 9): el programa comprueba que
+  sea la región correcta, sin cambiarla.
 
 ## Cómo descargarlo e instalarlo
 
 1. Entra en la página de versiones:
    https://github.com/lucifernava/gestor-mods-accesible/releases/latest
-2. En la sección "Assets", descarga el archivo `GestorMods-0.5.0.zip`.
+2. En la sección "Assets", descarga el archivo `GestorMods-0.6.0.zip`.
 3. (Opcional) Comprueba que el archivo es el original. Abre PowerShell en la
    carpeta de descargas y escribe:
 
-       Get-FileHash GestorMods-0.5.0.zip
+       Get-FileHash GestorMods-0.6.0.zip
 
    El resultado debe ser exactamente:
 
-       DB230C255F017D68C17DD29280ADF7A15156416558175518D2F8693127BC33C7
+       8799ADBF93D3CEEBDA349B32005FE7454D1650C2A60B713344C113506EDB379B
 
 4. Extrae el .zip (menú contextual, "Extraer todo") en una carpeta tuya, por
    ejemplo en Documentos. No lo pongas en "Archivos de programa": así el
@@ -65,7 +68,7 @@ Pestaña Mods:
 
 Pestaña Juegos:
 - F5: buscar juegos automáticamente.
-- Control+O: elegir a mano la carpeta del juego. Control+R: quitar la carpeta elegida.
+- Control+O: elegir a mano la carpeta del juego, o la imagen de disco si el juego la usa. Control+R: quitar la carpeta elegida.
 - Control+E: abrir la carpeta en el Explorador. Control+B: carpetas donde buscar.
 
 ## Licencia
