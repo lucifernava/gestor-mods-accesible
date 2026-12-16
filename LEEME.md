@@ -15,15 +15,15 @@ con el teclado y el programa anuncia cada resultado.
 
 1. Entra en la página de versiones:
    https://github.com/lucifernava/gestor-mods-accesible/releases/latest
-2. En la sección "Assets", descarga el archivo `GestorMods-0.4.0.zip`.
+2. En la sección "Assets", descarga el archivo `GestorMods-0.5.0.zip`.
 3. (Opcional) Comprueba que el archivo es el original. Abre PowerShell en la
    carpeta de descargas y escribe:
 
-       Get-FileHash GestorMods-0.4.0.zip
+       Get-FileHash GestorMods-0.5.0.zip
 
    El resultado debe ser exactamente:
 
-       9188010EE77EE86396DC04DC9FB89E2788522F75ED6D0873F69F023007E317B8
+       DB230C255F017D68C17DD29280ADF7A15156416558175518D2F8693127BC33C7
 
 4. Extrae el .zip (menú contextual, "Extraer todo") en una carpeta tuya, por
    ejemplo en Documentos. No lo pongas en "Archivos de programa": así el
